@@ -1,0 +1,11 @@
+C:\Users\exc\Desktop\Hashtable_Kaigorodov\Hashtable_Kaigorodov\bin\Debug\Hashtable_Kaigorodov.exe.config
+C:\Users\exc\Desktop\Hashtable_Kaigorodov\Hashtable_Kaigorodov\bin\Debug\Hashtable_Kaigorodov.exe
+C:\Users\exc\Desktop\Hashtable_Kaigorodov\Hashtable_Kaigorodov\bin\Debug\Hashtable_Kaigorodov.pdb
+C:\Users\exc\Desktop\Hashtable_Kaigorodov\Hashtable_Kaigorodov\obj\Debug\Hashtable_Kaigorodov.csproj.AssemblyReference.cache
+C:\Users\exc\Desktop\Hashtable_Kaigorodov\Hashtable_Kaigorodov\obj\Debug\Hashtable_Kaigorodov.Form1.resources
+C:\Users\exc\Desktop\Hashtable_Kaigorodov\Hashtable_Kaigorodov\obj\Debug\Hashtable_Kaigorodov.Properties.Resources.resources
+C:\Users\exc\Desktop\Hashtable_Kaigorodov\Hashtable_Kaigorodov\obj\Debug\Hashtable_Kaigorodov.csproj.GenerateResource.cache
+C:\Users\exc\Desktop\Hashtable_Kaigorodov\Hashtable_Kaigorodov\obj\Debug\Hashtable_Kaigorodov.csproj.CoreCompileInputs.cache
+C:\Users\exc\Desktop\Hashtable_Kaigorodov\Hashtable_Kaigorodov\obj\Debug\Hashtable_Kaigorodov.exe
+C:\Users\exc\Desktop\Hashtable_Kaigorodov\Hashtable_Kaigorodov\obj\Debug\Hashtable_Kaigorodov.pdb
+C:\Users\exc\Desktop\Hashtable_Kaigorodov\Hashtable_Kaigorodov\obj\Debug\Hashtable_Kaigorodov.exe.config
